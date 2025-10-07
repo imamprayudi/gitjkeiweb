@@ -1,0 +1,19 @@
+p.tengah {
+  text-align:center;
+}
+
+.postengah {
+  display: flex;
+  justify-content: center;
+}
+
+.kanan { text-align: right; }
+.tengah { text-align:center;}
+
+span.err{
+  color: red;
+}
+
+span.sukses{
+  color:blue;
+}
